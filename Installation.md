@@ -6,6 +6,7 @@
 - [Homebrew (macOS, Linux)](#homebrew-macos-linux)
 - [Kubernetes](#kubernetes)
 - [Manual Installation](#manual-installation)
+- [Local Build](#local-build)
 
 ## Docker
 Run the below command as root or a member of the `docker` group:
@@ -87,7 +88,7 @@ For more information, see
 
 Download and run the [latest release binary](https://github.com/gabe565/ascii-movie/releases/latest) for your system and architecture.
 
-### Local Build
+## Local Build
 ```shell
 # Compile the app
 go install github.com/gabe565/ascii-movie@latest
