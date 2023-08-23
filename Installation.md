@@ -9,7 +9,7 @@
 - [Local Build](#local-build)
 
 ## Docker
-Run one of the below command as root or a member of the `docker` group:
+Run one of the below commands as root or a member of the `docker` group:
 
 #### Watch Locally
 The following command will run a container that plays the movie directly in your terminal.
@@ -25,7 +25,7 @@ sudo docker run --detach --port=22:22 --port=23:23 ghcr.io/gabe565/ascii-movie s
 ```
 
 ## Docker Compose
-First you will need a `docker-compose.yaml` file, such as the [one included in this repo](../blob/main/docker-compose.yaml). Run the below commands as root or a member of the `docker` group:
+First you will need a `docker-compose.yaml` file, such as the [one included in this repo](../blob/main/docker-compose.yaml). Run the below command as root or a member of the `docker` group:
 ```shell
 sudo docker compose up -d
 ```
