@@ -20,7 +20,7 @@ The suggest configuration method is with environment variables. To set a variabl
 ```shell
 sudo systemctl edit ascii-movie.service
 ```
-This will open a blank override file where you can specify environment variables. Any flag can get set as an environment variable by capitalizing it, replacing `-` with `_` and prefixing it with `ASCII_MOVIE. For example:
+This will open a blank override file where you can specify environment variables. Any flag can get set as an environment variable by capitalizing it, replacing `-` with `_` and prefixing it with `ASCII_MOVIE_`. For example:
 ```shell
 [Service]
 Environment="ASCII_MOVIE_CONCURRENT_STREAMS=20"
