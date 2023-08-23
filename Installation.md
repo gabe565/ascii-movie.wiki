@@ -86,3 +86,17 @@ For more information, see
 ## Manual Installation
 
 Download and run the [latest release binary](https://github.com/gabe565/ascii-movie/releases/latest) for your system and architecture.
+
+### Local Build
+```shell
+# Compile the app
+go install github.com/gabe565/ascii-movie@latest
+
+# Run the app in your terminal
+ascii-movie play
+
+# Or run it as a server
+ascii-movie serve
+
+# Now, run `ssh localhost` or `telnet localhost` to watch the movie!
+```
