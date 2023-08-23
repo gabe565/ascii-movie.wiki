@@ -27,7 +27,7 @@ docker compose up -d
    ```
 
 2. Add gabe565 apt repository
-   ```
+   ```shell
    echo 'deb [trusted=yes] https://apt.gabe565.com /' | sudo tee /etc/apt/sources.list.d/gabe565.list
    ```
 
@@ -76,6 +76,9 @@ brew install gabe565/tap/ascii-movie
 ## Kubernetes
 
 A Helm chart is available to make Kubernetes simplify deployment to Kubernetes.
+```shell
+helm install ascii-movie oci://ghcr.io/gabe565/charts/ascii-movie
+```
 For more information, see
 [charts.gabe565.com](https://charts.gabe565.com/charts/ascii-movie/) or
 [Artifact Hub](https://artifacthub.io/packages/helm/gabe565/ascii-movie).
