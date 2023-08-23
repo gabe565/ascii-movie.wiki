@@ -1,4 +1,3 @@
-## Table of Contents
 - [Docker](#docker)
 - [Docker Compose](#docker-compose)
 - [APT (Ubuntu, Debian)](#apt-ubuntu-debian)
