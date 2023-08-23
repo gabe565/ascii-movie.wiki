@@ -13,7 +13,7 @@ Run the below command as root or a member of the `docker` group:
 docker run --network=host --name=ascii-movie ghcr.io/gabe565/ascii-movie
 ```
 
-### Docker Compose
+## Docker Compose
 First you will need a `docker-compose.yaml` file, such as the [one included in this repo](docker-compose.yaml). Run the below commands as root or a member of the `docker` group:
 ```shell
 docker compose up -d
