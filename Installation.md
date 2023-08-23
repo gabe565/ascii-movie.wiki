@@ -9,15 +9,25 @@
 - [Local Build](#local-build)
 
 ## Docker
-Run the below command as root or a member of the `docker` group:
+Run one of the below command as root or a member of the `docker` group:
+
+#### Watch Locally
+The following command will run a container that plays the movie directly in your terminal.
+
 ```shell
-docker run --network=host --name=ascii-movie ghcr.io/gabe565/ascii-movie
+sudo docker run --rm -it ghcr.io/gabe565/ascii-movie play
+```
+
+#### Serve Movie over Telnet and SSH
+The following command will run a Telnet server on port `23` and an SSH server on port `2222`.
+```shell
+sudo docker run --detach --port=22:22 --port=23:23 ghcr.io/gabe565/ascii-movie serve
 ```
 
 ## Docker Compose
 First you will need a `docker-compose.yaml` file, such as the [one included in this repo](../blob/main/docker-compose.yaml). Run the below commands as root or a member of the `docker` group:
 ```shell
-docker compose up -d
+sudo docker compose up -d
 ```
 
 ## APT (Ubuntu, Debian)
