@@ -56,7 +56,7 @@ sudo docker compose up -d
 
 1. If you don't have it already, install the `ca-certificates` package
    ```shell
-   sudo yum install ca-certificates
+   sudo dnf install ca-certificates
    ```
 
 2. Add gabe565 rpm repository to `/etc/yum.repos.d/gabe565.repo`
@@ -70,7 +70,7 @@ sudo docker compose up -d
 
 3. Install ASCII Movie
    ```shell
-   sudo yum install ascii-movie
+   sudo dnf install ascii-movie
    ```
 
 ## AUR (Arch Linux)
