@@ -29,7 +29,7 @@ Environment="ASCII_MOVIE_TELNET_ADDRESS=:23"
 ```
 
 ### macOS
-Use [brew services](https://github.com/Homebrew/homebrew-services) to start ASCII Movie:
+ASCII Movie can be started by running the following in a terminal:
 ```shell
-brew services start ascii-movie
+ascii-movie serve
 ```
