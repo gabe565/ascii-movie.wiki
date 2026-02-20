@@ -101,7 +101,7 @@ Download and run the [latest release binary](https://github.com/gabe565/ascii-mo
 ## Local Build
 ```shell
 # Compile the app
-go install github.com/gabe565/ascii-movie@latest
+go install gabe565.com/ascii-movie@latest
 
 # Run the app in your terminal
 ascii-movie play
